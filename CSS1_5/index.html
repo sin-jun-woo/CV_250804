@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- 이 문서가 HTML5 문서임을 선언합니다. -->
+<html lang="en">
+  <!-- HTML 문서의 시작을 나타내며, 주 사용 언어가 영어(en)임을 명시합니다. 한국어 콘텐츠이므로 "ko"로 바꾸는 것이 좋습니다. -->
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글이나 다른 언어가 깨지지 않게 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 다양한 기기(모바일, 태블릿 등)의 화면 크기에 맞게 페이지의 너비와 배율을 조정합니다. -->
+    <title>Document</title>
+    <!-- 브라우저 탭에 표시될 페이지의 제목입니다. "식물 목록"처럼 구체적인 이름으로 바꾸는 것이 좋습니다. -->
+
+    <!-- <link> 태그를 사용하여 외부 CSS 파일을 HTML 문서에 연결합니다. -->
+    <!-- rel="stylesheet"는 연결할 파일이 스타일 시트임을 명시합니다. -->
+    <!-- href="./style.css"는 현재 HTML 파일과 같은 폴더에 있는 style.css 파일을 연결하라는 의미입니다. -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 웹페이지에 실제로 보이는 모든 콘텐츠가 이 태그 안에 들어갑니다. -->
+
+    <!-- <span> 태그는 텍스트의 특정 부분을 묶는 인라인(inline) 요소입니다. -->
+    <!-- class 속성을 사용하여 여러 개의 클래스를 공백으로 구분하여 지정할 수 있습니다. -->
+    <!-- 이 요소는 'middle'과 'caution' 두 개의 클래스를 가집니다. style.css 파일에 정의된 .middle과 .caution 스타일이 모두 적용됩니다. -->
+    <span class="middle caution">알로에</span>
+
+    <!-- 이 요소는 'low'와 'caution' 클래스를 가집니다. -->
+    <span class="low caution">스투키</span>
+
+    <!-- 이 요소는 'low' 클래스 하나만 가집니다. -->
+    <span class="low">테이블야자</span>
+
+    <!-- 이 요소는 'middle'과 'humidification' 클래스를 가집니다. -->
+    <span class="middle humidification">접란</span>
+
+    <!-- 이 요소도 'middle'과 'humidification' 클래스를 가집니다. -->
+    <span class="middle humidification">금전수</span>
+  </body>
+</html>

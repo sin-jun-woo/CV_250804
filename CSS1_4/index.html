@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- 이 문서가 HTML5 문서임을 선언합니다. -->
+<html lang="en">
+  <!-- HTML 문서의 시작을 나타내며, 주 사용 언어가 영어(en)임을 명시합니다. 한국어 콘텐츠이므로 "ko"로 바꾸는 것이 좋습니다. -->
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글이나 다른 언어가 깨지지 않게 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 다양한 기기(모바일, 태블릿 등)의 화면 크기에 맞게 페이지의 너비와 배율을 조정합니다. -->
+    <title>Document</title>
+    <!-- 브라우저 탭에 표시될 페이지의 제목입니다. "CSS 클래스와 ID"처럼 구체적인 이름으로 바꾸는 것이 좋습니다. -->
+
+    <!-- <link> 태그를 사용하여 외부 CSS 파일을 HTML 문서에 연결합니다. -->
+    <!-- rel="stylesheet"는 연결할 파일이 스타일 시트임을 명시합니다. -->
+    <!-- href 속성에는 CSS 파일의 경로(URL)를 지정합니다. 이 파일에 정의된 스타일이 현재 HTML 문서에 적용됩니다. -->
+    <link
+      rel="stylesheet"
+      href="https://storage.googleapis.com/codingvalley/src/CSS_4_style.css"
+    />
+  </head>
+  <body>
+    <!-- 웹페이지에 실제로 보이는 모든 콘텐츠가 이 태그 안에 들어갑니다. -->
+
+    <!-- <h3> 태그에 'bold'와 'orange'라는 두 개의 클래스(class)를 지정했습니다. -->
+    <!-- 띄어쓰기로 여러 클래스를 적용할 수 있으며, 외부 CSS 파일에 정의된 .bold와 .orange 스타일이 모두 적용됩니다. -->
+    <h3 class="bold orange">성현</h3>
+    <p>
+      국적 :
+      <!-- <span> 태그에 'italic'이라는 ID를 지정했습니다. -->
+      <!-- ID는 한 페이지 내에서 고유해야 하며, CSS에서는 '#' 기호로 선택합니다 (예: #italic { ... }). -->
+      <span id="italic">한국</span>
+    </p>
+    <p>
+      성별 :
+      <!-- 이 <span> 태그에는 'line'과 'orange' 클래스가 적용되어, 해당 스타일들이 적용됩니다. -->
+      <span class="line orange">남성</span>
+    </p>
+    <br />
+    <!-- <br> 태그는 줄바꿈을 합니다. 구조적인 간격을 위해서는 CSS의 margin 속성을 사용하는 것이 더 좋습니다. -->
+
+    <!-- 이 <h3> 태그에는 'bold'와 'green' 클래스가 적용됩니다. -->
+    <h3 class="bold green">제시카</h3>
+    <p>국적 : 미국</p>
+    <p>
+      성별 :
+      <!-- 이 <span> 태그에는 'line'과 'green' 클래스가 적용됩니다. -->
+      <span class="line green">여성</span>
+    </p>
+  </body>
+</html>

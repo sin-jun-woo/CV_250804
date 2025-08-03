@@ -1,0 +1,39 @@
+/* 'span'은 태그 선택자(Type Selector)입니다. */
+/* HTML 문서의 모든 <span> 태그에 이 스타일을 적용합니다. */
+span {
+  /* 모든 span 태그에 1픽셀 두께의 검은색 실선 테두리를 추가합니다. */
+  border: 1px solid black;
+  /* 모든 span 태그의 글자 크기를 16픽셀로 설정합니다. */
+  font-size: 16px;
+}
+
+/* '.caution'은 클래스 선택자(Class Selector)입니다. */
+/* class="caution" 속성을 가진 모든 요소의 스타일을 지정합니다. */
+.caution {
+  /* 글자 색상을 어두운 빨간색(#aa3735)으로 변경합니다. */
+  color: #aa3735;
+}
+
+/* '.low.caution'은 연결 선택자(Chained Selector)입니다. */
+/* 'low' 클래스와 'caution' 클래스를 동시에 가진 요소에만 이 스타일을 적용합니다. */
+/* 이 선택자는 .caution이나 .low 단독 선택자보다 우선순위가 높습니다(더 구체적입니다). */
+.low.caution {
+  /* 테두리를 2픽셀 두께의 빨간색 실선으로 변경합니다. */
+  /* 이 스타일은 위 'span' 선택자의 border 스타일을 덮어씁니다. */
+  border: 2px solid red;
+}
+
+/* '.low, .humidification'은 그룹 선택자(Grouping Selector)입니다. */
+/* 쉼표(,)를 사용하여 'low' 클래스를 가진 요소와 'humidification' 클래스를 가진 요소를 모두 선택합니다. */
+.low,
+.humidification {
+  /* 배경색을 하늘색(#87cefa)으로 지정합니다. */
+  background-color: #87cefa;
+}
+
+/* '.humidification'은 클래스 선택자입니다. */
+/* class="humidification" 속성을 가진 모든 요소의 스타일을 지정합니다. */
+.humidification {
+  /* 글자 색상을 초록색(green)으로 변경합니다. */
+  color: green;
+}
